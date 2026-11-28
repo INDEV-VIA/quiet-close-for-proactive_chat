@@ -1,0 +1,56 @@
+{
+  "enabled": {
+    "type": "bool",
+    "description": "[开关] 启用安静收尾",
+    "default": true,
+    "hint": "关掉后完全不干预主动消息。"
+  },
+  "keywords": {
+    "type": "string",
+    "description": "[关键词] 出现这些词就判定为收尾",
+    "default": "睡了,睡觉,晚安,不聊了,先这样,我不说话了,下线,去睡了,困了,我睡了,晚安啦",
+    "hint": "contains 模式用逗号（中英文均可）分隔；regex 模式按行填写正则，例如 ^(晚安|睡了)。"
+  },
+  "match_mode": {
+    "type": "string",
+    "description": "[匹配方式] contains 或 regex",
+    "default": "contains",
+    "hint": "contains=包含匹配，省事但容易误伤；regex=正则匹配，可用 ^ 锚定句首来收紧（如 ^(晚安|睡了|不聊了)）。"
+  },
+  "private_only": {
+    "type": "bool",
+    "description": "[范围] 只处理私聊",
+    "default": true,
+    "hint": "群聊里大家互相说晚安太常见，默认不处理；群聊的沉默计时由主动消息插件自己负责。"
+  },
+  "scan_bot_reply": {
+    "type": "bool",
+    "description": "[范围] 也扫描机器人的回复",
+    "default": true,
+    "hint": "角色自己说出「晚安」时也算收尾。只想认你这边说的话就关掉。"
+  },
+  "cooldown_seconds": {
+    "type": "int",
+    "description": "[冷却] 同一会话两次触发的最小间隔（秒）",
+    "default": 60,
+    "hint": "防止连续几条消息反复触发清理；设为 0 表示不限制。"
+  },
+  "retry_rounds": {
+    "type": "int",
+    "description": "[重试] 额外清理轮数",
+    "default": 2,
+    "hint": "主动消息在收到消息时会「取消 + 重排」，晚到的重排需要再清一次。0-5，默认 2（即共 3 轮）。"
+  },
+  "retry_interval_seconds": {
+    "type": "float",
+    "description": "[重试] 每轮间隔（秒）",
+    "default": 2.0,
+    "hint": "默认 2 秒；网络/磁盘慢的机器可以调到 3-5 秒。"
+  },
+  "persist_clear": {
+    "type": "bool",
+    "description": "[持久化] 清理后立即保存主动消息数据",
+    "default": true,
+    "hint": "关闭后，重启 AstrBot 时主动消息可能从旧数据恢复出「幽灵排程」，一般不要关。"
+  }
+}

@@ -1,0 +1,13 @@
+name: quiet-close
+display_name: 安静收尾（quiet-close）
+desc: 你或她说出「睡了 / 晚安 / 不聊了」之后，立刻清掉 Proactive Chat（主动消息）在这个会话里排好的待发任务：说过晚安，就真的安静。
+short_desc: 说了晚安就真的安静
+author: indev-viewer
+version: 1.0.0
+repo: https://github.com/indev-viewer/quiet-close
+category: 工具
+tags:
+  - 主动消息
+  - 静音
+  - 晚安
+  - Proactive Chat
