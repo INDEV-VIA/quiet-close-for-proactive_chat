@@ -307,6 +307,6 @@ quiet-close/
 - 灵感与接口来自 [Proactive Chat](https://github.com/pancakes-labs/astrbot_plugin_proactive_chat)
   （作者 DBJD-CR 与贡献者）。本插件不包含其代码，仅调用其公开方法。
 - 基于 [AstrBot](https://github.com/AstrBotDevs/AstrBot) 插件体系。
-- 本项目以 [MIT License](LICENSE) 发布，作者 **indev-viewer**。
+- 本项目以 [MIT License](LICENSE) 发布，作者 **INDEV-VIA**。
 
 > 如果这个插件帮你换回了一个安静的夜晚，欢迎点个 Star。
